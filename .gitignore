@@ -1,0 +1,9 @@
+node_modules
+dist
+dist-server
+*.tsbuildinfo
+.DS_Store
+*.local
+.vercel
+dev.log
+preview.log
